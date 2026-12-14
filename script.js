@@ -123,7 +123,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const phone = document.getElementById("wa-phone")?.value.trim() || "";
       const msg = document.getElementById("wa-message")?.value.trim() || "";
       const text = `Hi Laila's Café!%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0AMessage: ${encodeURIComponent(msg)}`;
-      window.open(`https://wa.me/?text=${text}`, "_blank", "noopener");
+      window.open(`https://api.whatsapp.com/send?text=${text}`, "_blank", "noopener");
     });
   }
 
